@@ -37,6 +37,13 @@
 | 主電源 | 単3電池×4 |
 | モーター用電源 | 単3電池×4 |
 
+## プログラム
+
+- [`firmware/MAICR_MKII/MAICR_MKII.ino`](firmware/MAICR_MKII/MAICR_MKII.ino)
+- 使用ライブラリ: IRremote、Servo、Stepper
+
+再ビルドは未確認。
+
 ## ギャラリー
 
 <img src="images/02.jpg" width="420">
